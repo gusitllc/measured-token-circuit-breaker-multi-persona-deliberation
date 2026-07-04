@@ -1,0 +1,27 @@
+{
+  "name": "measured-token-circuit-breaker-multi-persona-deliberation",
+  "version": "1.0.0",
+  "description": "Defensive-publication reference implementation: A mixture-of-agents orchestrator that meters ACTUAL consumed tokens mid-pipeline to deterministically skip synthesis and return the best already-paid-for single answer, with a layered degradation ladder and per-persona audit trace.",
+  "license": "AGPL-3.0-or-later",
+  "private": false,
+  "type": "module",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "homepage": "https://github.com/gusitllc/measured-token-circuit-breaker-multi-persona-deliberation",
+  "keywords": [
+    "mixture-of-agents",
+    "circuit breaker",
+    "token metering",
+    "multi-agent synthesis",
+    "graceful degradation",
+    "LLM orchestration",
+    "cost control",
+    "audit trace"
+  ],
+  "scripts": {
+    "start": "node src/example.js",
+    "test": "node src/example.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "measured-token-circuit-breaker-multi-persona-deliberation",
+  "description": "A mixture-of-agents orchestrator that meters ACTUAL consumed tokens mid-pipeline to deterministically skip synthesis and return the best already-paid-for single answer, with a layered degradation ladder and per-persona audit trace.",
+  "topics": [
+    "defensive-publication",
+    "prior-art",
+    "multi-agent",
+    "llm-orchestration",
+    "cost-control",
+    "os-kernel"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}

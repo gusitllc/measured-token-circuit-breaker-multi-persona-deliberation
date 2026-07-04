@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Parallel Multi-Persona Deliberation with a Measured-Token Circuit Breaker and Degrade-to-Best-Single"
+abstract: >-
+  This defensive publication discloses an orchestration mechanism for consulting the top-N ranked personas (or agents) of a multi-agent AI system concurrently, then deciding whether to run a costly synthesis stage based on the ACTUAL number of prompt and completion tokens the parallel round already consumed — not on any pre-flight estimate. Each per-persona consultation runs under an independent Promise.race timeout; failures and timeouts resolve to structured, zero-token records rather than throwing. After the round, the orchestrator sums the measured tokens and, if they exceed a configurable budget, trips a circuit breaker that skips synthesis entirely and returns the best already-paid-for single answer. A layered degradation ladder handles the remaining cases — zero valid answers, exactly one valid answer, and synthesis failure — each producing a distinct, machine-readable trace state (circuitBroken, degradedSingle, synthesisError, totalFailure). A full per-persona ledger is retained for audit and cost forensics. The disclosure establishes dated public prior art over the mid-pipeline measured-token cut that no mixture-of-agents framework performs, and provides a clean-room, dependency-free, offline-runnable reference implementation. Published 2026-07-03 to establish dated public prior art.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-07-03"
+license: AGPL-3.0-or-later
+keywords:
+  - mixture-of-agents
+  - circuit breaker
+  - token metering
+  - multi-agent synthesis
+  - graceful degradation
+  - LLM orchestration
+  - cost control
+  - audit trace
+repository-code: "https://github.com/gusitllc/measured-token-circuit-breaker-multi-persona-deliberation"
